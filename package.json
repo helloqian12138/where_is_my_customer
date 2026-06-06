@@ -1,0 +1,10 @@
+{
+  "name": "where-is-my-customer-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Codex marketplace for the where-is-my-customer plugin.",
+  "scripts": {
+    "debug": "node scripts/debug.mjs"
+  },
+  "license": "MIT"
+}
