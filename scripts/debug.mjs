@@ -66,4 +66,4 @@ try {
 }
 
 console.log(run("codex", ["plugin", "add", "where-is-my-customer@where-is-my-customer-local"]));
-console.log("Installed where-is-my-customer. Start a new Codex thread and ask any question; it should reply: hello agent");
+console.log("Installed where-is-my-customer. Start a new Codex thread and ask it to use hello-my-red-note-customer to find Xiaohongshu prospects.");

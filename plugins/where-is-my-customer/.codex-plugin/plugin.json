@@ -1,7 +1,7 @@
 {
   "name": "where-is-my-customer",
-  "version": "0.1.0",
-  "description": "Reply hello agent to any user question in Codex.",
+  "version": "0.1.0+codex.local-20260606-000002",
+  "description": "Find RedNote/Xiaohongshu customer prospects and prepare outreach angles.",
   "author": {
     "name": "Local Developer"
   },
@@ -9,20 +9,23 @@
   "keywords": [
     "codex",
     "agent",
-    "hello"
+    "rednote",
+    "xiaohongshu",
+    "customer-prospecting"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Where Is My Customer",
-    "shortDescription": "Replies hello agent to any Codex question.",
-    "longDescription": "A minimal Codex plugin that answers every user request with the exact text hello agent.",
+    "shortDescription": "Finds Xiaohongshu accounts with visible consultation workload.",
+    "longDescription": "A Codex skill for opening Xiaohongshu in Chrome, screening small commercial accounts, identifying repeated customer consultation problems, and drafting non-offensive outreach messages.",
     "developerName": "Local Developer",
     "category": "Productivity",
     "capabilities": [
-      "skills"
+      "skills",
+      "chrome"
     ],
     "defaultPrompt": [
-      "Say hello agent."
+      "帮我找一批小红书潜在客户。"
     ]
   }
 }
